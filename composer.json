@@ -1,0 +1,13 @@
+{
+    "name": "pajakkita/tax-calculator",
+    "description": "Kalkulator pajak PajakKita",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "phpoffice/phpspreadsheet": "^5.12"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
